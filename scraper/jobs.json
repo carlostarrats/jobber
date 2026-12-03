@@ -1,5 +1,187 @@
 [
   {
+    "id": "ab-actcareers-5c1813c0-6ea1-4b0a-b0f5-1616dfa66f67",
+    "title": "Product Designer (UX), HCI",
+    "company": "actcareers",
+    "companyUrl": "https://jobs.ashbyhq.com/actcareers",
+    "location": "United States",
+    "city": "United States",
+    "remote": true,
+    "url": "https://jobs.ashbyhq.com/actcareers/5c1813c0-6ea1-4b0a-b0f5-1616dfa66f67",
+    "platform": "ashby",
+    "roleType": "product_design",
+    "posted": "2026-12-03",
+    "scraped": "2026-12-03"
+  },
+  {
+    "id": "ab-actcareers-74f7575f-9515-4b5c-a75f-39f08050a40c",
+    "title": "UX Designer",
+    "company": "actcareers",
+    "companyUrl": "https://jobs.ashbyhq.com/actcareers",
+    "location": "United States",
+    "city": "United States",
+    "remote": true,
+    "url": "https://jobs.ashbyhq.com/actcareers/74f7575f-9515-4b5c-a75f-39f08050a40c",
+    "platform": "ashby",
+    "roleType": "ux_design",
+    "posted": "2026-12-03",
+    "scraped": "2026-12-03"
+  },
+  {
+    "id": "ab-actcareers-fb92928d-a488-4073-a340-b7cf3b85f4aa",
+    "title": "Lead UX Designer",
+    "company": "actcareers",
+    "companyUrl": "https://jobs.ashbyhq.com/actcareers",
+    "location": "United States",
+    "city": "United States",
+    "remote": true,
+    "url": "https://jobs.ashbyhq.com/actcareers/fb92928d-a488-4073-a340-b7cf3b85f4aa",
+    "platform": "ashby",
+    "roleType": "ux_design",
+    "posted": "2026-12-03",
+    "scraped": "2026-12-03"
+  },
+  {
+    "id": "ab-actcareers-5135ab14-2876-4015-8bb1-5eed6e102b45",
+    "title": "UX Designer, AI App",
+    "company": "actcareers",
+    "companyUrl": "https://jobs.ashbyhq.com/actcareers",
+    "location": "New York, United States",
+    "city": "New York",
+    "remote": true,
+    "url": "https://jobs.ashbyhq.com/actcareers/5135ab14-2876-4015-8bb1-5eed6e102b45",
+    "platform": "ashby",
+    "roleType": "ux_design",
+    "posted": "2026-12-03",
+    "scraped": "2026-12-03"
+  },
+  {
+    "id": "ab-actcareers-4cada5a2-dd75-46ae-b596-241183b9267b",
+    "title": "AI Phone - Product Designer",
+    "company": "actcareers",
+    "companyUrl": "https://jobs.ashbyhq.com/actcareers",
+    "location": "United States",
+    "city": "United States",
+    "remote": true,
+    "url": "https://jobs.ashbyhq.com/actcareers/4cada5a2-dd75-46ae-b596-241183b9267b",
+    "platform": "ashby",
+    "roleType": "product_design",
+    "posted": "2026-12-03",
+    "scraped": "2026-12-03"
+  },
+  {
+    "id": "ab-reacher-79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
+    "title": "Product Designer",
+    "company": "reacher",
+    "companyUrl": "https://jobs.ashbyhq.com/reacher",
+    "location": "Los Angeles",
+    "city": "Los Angeles",
+    "remote": true,
+    "url": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
+    "platform": "ashby",
+    "roleType": "product_design",
+    "posted": "2026-12-03",
+    "scraped": "2026-12-03"
+  },
+  {
+    "id": "gh-coinbase-8301285",
+    "title": "Senior Product Designer, Developer Foundations",
+    "company": "coinbase",
+    "companyUrl": "https://boards.greenhouse.io/coinbase",
+    "location": "Remote - USA",
+    "city": "USA",
+    "remote": true,
+    "url": "https://www.coinbase.com/careers/positions/8301285?gh_jid=8301285",
+    "platform": "greenhouse",
+    "roleType": "product_design",
+    "posted": "2026-12-02",
+    "scraped": "2026-12-03"
+  },
+  {
+    "id": "gh-coinbase-8280149",
+    "title": "Senior Product Designer, Platform",
+    "company": "coinbase",
+    "companyUrl": "https://boards.greenhouse.io/coinbase",
+    "location": "Remote - USA",
+    "city": "USA",
+    "remote": true,
+    "url": "https://www.coinbase.com/careers/positions/8280149?gh_jid=8280149",
+    "platform": "greenhouse",
+    "roleType": "product_design",
+    "posted": "2026-12-02",
+    "scraped": "2026-12-03"
+  },
+  {
+    "id": "gh-life360-8790900002",
+    "title": "Senior Product Designer II, Revenue Experimentation",
+    "company": "life360",
+    "companyUrl": "https://boards.greenhouse.io/life360",
+    "location": "Remote, USA; Remote, Canada",
+    "city": "",
+    "remote": true,
+    "url": "https://job-boards.greenhouse.io/life360/jobs/8790900002",
+    "platform": "greenhouse",
+    "roleType": "product_design",
+    "posted": "2026-12-02",
+    "scraped": "2026-12-03"
+  },
+  {
+    "id": "gh-otter-8783008002",
+    "title": "Product Designer - Product Platform",
+    "company": "otter",
+    "companyUrl": "https://boards.greenhouse.io/otter",
+    "location": "Los Angeles, CA",
+    "city": "Los Angeles",
+    "remote": false,
+    "url": "https://job-boards.greenhouse.io/otter/jobs/8783008002",
+    "platform": "greenhouse",
+    "roleType": "product_design",
+    "posted": "2026-12-02",
+    "scraped": "2026-12-03"
+  },
+  {
+    "id": "gh-samsara-8358687",
+    "title": "Lead Product Designer",
+    "company": "samsara",
+    "companyUrl": "https://boards.greenhouse.io/samsara",
+    "location": "Remote - US",
+    "city": "US",
+    "remote": true,
+    "url": "https://www.samsara.com/company/careers/roles/8358687?gh_jid=8358687",
+    "platform": "greenhouse",
+    "roleType": "product_design",
+    "posted": "2026-12-02",
+    "scraped": "2026-12-03"
+  },
+  {
+    "id": "gh-samsara-8358690",
+    "title": "Staff Product Designer",
+    "company": "samsara",
+    "companyUrl": "https://boards.greenhouse.io/samsara",
+    "location": "Remote - US",
+    "city": "US",
+    "remote": true,
+    "url": "https://www.samsara.com/company/careers/roles/8358690?gh_jid=8358690",
+    "platform": "greenhouse",
+    "roleType": "product_design",
+    "posted": "2026-12-02",
+    "scraped": "2026-12-03"
+  },
+  {
+    "id": "gh-teamlfg-6265859004",
+    "title": "Principal UX Designer",
+    "company": "teamlfg",
+    "companyUrl": "https://boards.greenhouse.io/teamlfg",
+    "location": "United States, Remote",
+    "city": "United States",
+    "remote": true,
+    "url": "https://job-boards.greenhouse.io/teamlfg/jobs/6265859004",
+    "platform": "greenhouse",
+    "roleType": "ux_design",
+    "posted": "2026-12-02",
+    "scraped": "2026-12-03"
+  },
+  {
     "id": "gh-calm-8966813002",
     "title": "Senior Product Designer",
     "company": "calm",
@@ -11,7 +193,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-01",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "gh-clearstreet-8241344",
@@ -25,7 +207,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-01",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "gh-coinbase-8407169",
@@ -39,7 +221,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-01",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "gh-dropbox-8404838",
@@ -53,7 +235,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-01",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "gh-evolvevacationrental-8035010003",
@@ -67,7 +249,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-01",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "gh-oscar-7681404",
@@ -81,7 +263,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-01",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "gh-oscar-8429954",
@@ -95,35 +277,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-01",
-    "scraped": "2026-12-02"
-  },
-  {
-    "id": "gh-otter-8783008002",
-    "title": "Product Designer - Product Platform",
-    "company": "otter",
-    "companyUrl": "https://boards.greenhouse.io/otter",
-    "location": "Los Angeles, CA",
-    "city": "Los Angeles",
-    "remote": false,
-    "url": "https://job-boards.greenhouse.io/otter/jobs/8783008002",
-    "platform": "greenhouse",
-    "roleType": "product_design",
-    "posted": "2026-12-01",
-    "scraped": "2026-12-02"
-  },
-  {
-    "id": "gh-teamlfg-6265859004",
-    "title": "Principal UX Designer",
-    "company": "teamlfg",
-    "companyUrl": "https://boards.greenhouse.io/teamlfg",
-    "location": "United States, Remote",
-    "city": "United States",
-    "remote": true,
-    "url": "https://job-boards.greenhouse.io/teamlfg/jobs/6265859004",
-    "platform": "greenhouse",
-    "roleType": "ux_design",
-    "posted": "2026-12-01",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "gh-twilio-8310632",
@@ -137,7 +291,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-01",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "ab-hims-and-hers-0e7f0c30-be49-485c-8fd2-6cbb115c5e98",
@@ -151,7 +305,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-12-01",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "ab-vetcove-2ac236aa-3ffa-4dee-b795-c20225e718ef",
@@ -165,7 +319,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-12-01",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "gh-consensys-8397772",
@@ -179,7 +333,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-30",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "gh-figure-8841922002",
@@ -193,7 +347,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-30",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "gh-mindgrub-8219792003",
@@ -207,7 +361,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-30",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "ab-bjakcareer-3dfde650-4e74-4668-b190-6c832dd10797",
@@ -221,7 +375,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-11-30",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "ab-geniusai-a0732d0d-73e0-4cfc-9593-41b8865b6324",
@@ -235,7 +389,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-11-30",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "ab-handshake-cfce596f-d7be-4703-bcbe-6d8c94643dc3",
@@ -249,7 +403,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-11-30",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "ab-canals-176dbba0-6a6e-423f-a5f8-2e3fca5be916",
@@ -263,7 +417,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-11-27",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "gh-twinhealth-6020240004",
@@ -277,7 +431,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-25",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "ab-assured-edec46b0-ebcd-471a-a44a-bb2721041bb6",
@@ -291,7 +445,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-11-25",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "ab-assured-2d41f005-2af4-438b-ab6d-9156c8f31367",
@@ -305,7 +459,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-11-25",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "ab-assured-7be0651f-9f3e-4194-82d4-bcc00e2b48d0",
@@ -319,7 +473,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-11-25",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "ab-cambio-8253f3fb-9be1-4d1f-9c76-4b7513748e74",
@@ -333,7 +487,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-11-25",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "gh-fashionnova-7291424",
@@ -347,7 +501,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-24",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "gh-flodesk-5494075008",
@@ -361,7 +515,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-24",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "gh-kettle-8961259002",
@@ -375,7 +529,21 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-24",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
+  },
+  {
+    "id": "gh-ondofinance-4520498009",
+    "title": "Senior Product Designer, Consumer Mobile",
+    "company": "ondofinance",
+    "companyUrl": "https://boards.greenhouse.io/ondofinance",
+    "location": "Remote",
+    "city": "",
+    "remote": true,
+    "url": "https://job-boards.greenhouse.io/ondofinance/jobs/4520498009",
+    "platform": "greenhouse",
+    "roleType": "product_design",
+    "posted": "2026-11-24",
+    "scraped": "2026-12-03"
   },
   {
     "id": "gh-upstart-8415529",
@@ -389,7 +557,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-24",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "gh-databento-8407374",
@@ -403,7 +571,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-23",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "gh-reddit-8201913",
@@ -417,7 +585,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-23",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "gh-reddit-7701558",
@@ -431,7 +599,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-23",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "gh-themotleyfool-5295962007",
@@ -445,7 +613,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-23",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "lv-teamsnap-0c158d3c-a42e-4cea-88dc-cac74457918c",
@@ -459,7 +627,7 @@
     "platform": "lever",
     "roleType": "product_design",
     "posted": "2026-11-23",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "ab-rula-63921243-2642-4417-b9bf-9c8671cb038f",
@@ -473,7 +641,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-11-23",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "ab-tilthq-df39a058-5fbd-4aab-b17a-2f4d814e38ae",
@@ -487,7 +655,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-11-21",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "gh-tailscale-4757463005",
@@ -501,7 +669,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-20",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "gh-stripe-8282390",
@@ -515,7 +683,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-19",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "gh-stripe-8031782",
@@ -529,7 +697,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-19",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "gh-thrivemarket-4436311009",
@@ -543,7 +711,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-19",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   },
   {
     "id": "ab-openai-919b3666-14c2-4c70-b28c-7a49fedc418e",
@@ -557,76 +725,6 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-11-19",
-    "scraped": "2026-12-02"
-  },
-  {
-    "id": "gh-billtrust-8208260003",
-    "title": "Lead UX Designer",
-    "company": "billtrust",
-    "companyUrl": "https://boards.greenhouse.io/billtrust",
-    "location": "United States (Remote)",
-    "city": "United States",
-    "remote": true,
-    "url": "https://www.billtrust.com/careers/job-openings/?gh_jid=8208260003",
-    "platform": "greenhouse",
-    "roleType": "ux_design",
-    "posted": "2026-11-18",
-    "scraped": "2026-12-02"
-  },
-  {
-    "id": "gh-coinbase-8397873",
-    "title": "Staff Product Designer, Onchain Yield & Investments ",
-    "company": "coinbase",
-    "companyUrl": "https://boards.greenhouse.io/coinbase",
-    "location": "Remote - USA",
-    "city": "USA",
-    "remote": true,
-    "url": "https://www.coinbase.com/careers/positions/8397873?gh_jid=8397873",
-    "platform": "greenhouse",
-    "roleType": "product_design",
-    "posted": "2026-11-18",
-    "scraped": "2026-12-02"
-  },
-  {
-    "id": "ab-pebl-d3a352fe-3ad7-4383-b64a-9b487ab7571b",
-    "title": "Lead Product Designer, AI",
-    "company": "pebl",
-    "companyUrl": "https://jobs.ashbyhq.com/pebl",
-    "location": " Palo Alto, CA ",
-    "city": "Palo Alto",
-    "remote": true,
-    "url": "https://jobs.ashbyhq.com/pebl/d3a352fe-3ad7-4383-b64a-9b487ab7571b",
-    "platform": "ashby",
-    "roleType": "product_design",
-    "posted": "2026-11-18",
-    "scraped": "2026-12-02"
-  },
-  {
-    "id": "ab-prophet-security-11f278b2-fa82-419c-9464-88c5e366f733",
-    "title": "Principal Product Designer",
-    "company": "prophet-security",
-    "companyUrl": "https://jobs.ashbyhq.com/prophet-security",
-    "location": "Remote",
-    "city": "",
-    "remote": true,
-    "url": "https://jobs.ashbyhq.com/prophet-security/11f278b2-fa82-419c-9464-88c5e366f733",
-    "platform": "ashby",
-    "roleType": "product_design",
-    "posted": "2026-11-18",
-    "scraped": "2026-12-02"
-  },
-  {
-    "id": "ab-stepful-529eaa18-2031-45e0-b4c7-9c2b60ae58b2",
-    "title": "Staff Product Designer",
-    "company": "stepful",
-    "companyUrl": "https://jobs.ashbyhq.com/stepful",
-    "location": "New York City",
-    "city": "New York City",
-    "remote": true,
-    "url": "https://jobs.ashbyhq.com/Stepful/529eaa18-2031-45e0-b4c7-9c2b60ae58b2",
-    "platform": "ashby",
-    "roleType": "product_design",
-    "posted": "2026-11-18",
-    "scraped": "2026-12-02"
+    "scraped": "2026-12-03"
   }
 ]
