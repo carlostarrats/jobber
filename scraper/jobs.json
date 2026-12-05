@@ -1,5 +1,61 @@
 [
   {
+    "id": "gh-coinbase-8114474",
+    "title": "Senior Product Designer, Coinbase One",
+    "company": "coinbase",
+    "companyUrl": "https://boards.greenhouse.io/coinbase",
+    "location": "Remote - USA",
+    "city": "USA",
+    "remote": true,
+    "url": "https://www.coinbase.com/careers/positions/8114474?gh_jid=8114474",
+    "platform": "greenhouse",
+    "roleType": "product_design",
+    "posted": "2026-12-04",
+    "scraped": "2026-12-05"
+  },
+  {
+    "id": "gh-engine-8201746003",
+    "title": "Staff Product Designer, Growth & Activation",
+    "company": "engine",
+    "companyUrl": "https://boards.greenhouse.io/engine",
+    "location": "Remote - US",
+    "city": "US",
+    "remote": true,
+    "url": "https://job-boards.greenhouse.io/engine/jobs/8201746003",
+    "platform": "greenhouse",
+    "roleType": "product_design",
+    "posted": "2026-12-04",
+    "scraped": "2026-12-05"
+  },
+  {
+    "id": "gh-twilio-8433710",
+    "title": "Senior Web UX Designer",
+    "company": "twilio",
+    "companyUrl": "https://boards.greenhouse.io/twilio",
+    "location": "Remote - US",
+    "city": "US",
+    "remote": true,
+    "url": "https://job-boards.greenhouse.io/twilio/jobs/8433710",
+    "platform": "greenhouse",
+    "roleType": "ux_design",
+    "posted": "2026-12-04",
+    "scraped": "2026-12-05"
+  },
+  {
+    "id": "gh-wing-8882257002",
+    "title": "Senior Staff UX Designer",
+    "company": "wing",
+    "companyUrl": "https://boards.greenhouse.io/wing",
+    "location": "Palo Alto, California; Remote, USA",
+    "city": "Palo Alto",
+    "remote": true,
+    "url": "https://wing.com/careers/8882257002?gh_jid=8882257002",
+    "platform": "greenhouse",
+    "roleType": "ux_design",
+    "posted": "2026-12-04",
+    "scraped": "2026-12-05"
+  },
+  {
     "id": "gh-air-4472587009",
     "title": "Forward Deployed UX Designer",
     "company": "air",
@@ -11,7 +67,7 @@
     "platform": "greenhouse",
     "roleType": "ux_design",
     "posted": "2026-12-03",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "gh-coinbase-8439583",
@@ -25,7 +81,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-03",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "gh-dropbox-8404838",
@@ -39,7 +95,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-03",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "gh-kettle-8961259002",
@@ -53,7 +109,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-03",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "gh-nex-5166369008",
@@ -67,7 +123,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-03",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "gh-twilio-8310632",
@@ -81,7 +137,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-03",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "ab-actcareers-5c1813c0-6ea1-4b0a-b0f5-1616dfa66f67",
@@ -95,7 +151,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-12-03",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "ab-actcareers-74f7575f-9515-4b5c-a75f-39f08050a40c",
@@ -109,7 +165,7 @@
     "platform": "ashby",
     "roleType": "ux_design",
     "posted": "2026-12-03",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "ab-actcareers-fb92928d-a488-4073-a340-b7cf3b85f4aa",
@@ -123,7 +179,7 @@
     "platform": "ashby",
     "roleType": "ux_design",
     "posted": "2026-12-03",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "ab-actcareers-5135ab14-2876-4015-8bb1-5eed6e102b45",
@@ -137,7 +193,7 @@
     "platform": "ashby",
     "roleType": "ux_design",
     "posted": "2026-12-03",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "ab-actcareers-4cada5a2-dd75-46ae-b596-241183b9267b",
@@ -151,7 +207,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-12-03",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "ab-middesk-c7f766eb-2824-4096-ba8f-67feeb9c0d90",
@@ -165,7 +221,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-12-03",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "ab-reacher-79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
@@ -179,7 +235,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-12-03",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "gh-coinbase-8301285",
@@ -193,7 +249,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-02",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "gh-coinbase-8280149",
@@ -207,7 +263,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-02",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "gh-life360-8790900002",
@@ -221,7 +277,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-02",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "gh-otter-8783008002",
@@ -235,7 +291,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-02",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "gh-samsara-8358687",
@@ -249,7 +305,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-02",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "gh-samsara-8358690",
@@ -263,7 +319,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-02",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "gh-teamlfg-6265859004",
@@ -277,7 +333,7 @@
     "platform": "greenhouse",
     "roleType": "ux_design",
     "posted": "2026-12-02",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "gh-calm-8966813002",
@@ -291,7 +347,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-01",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "gh-clearstreet-8241344",
@@ -305,7 +361,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-01",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "gh-coinbase-8407169",
@@ -319,7 +375,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-01",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "gh-evolvevacationrental-8035010003",
@@ -333,7 +389,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-01",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "gh-oscar-7681404",
@@ -347,7 +403,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-01",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "gh-oscar-8429954",
@@ -361,7 +417,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-01",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "ab-hims-and-hers-0e7f0c30-be49-485c-8fd2-6cbb115c5e98",
@@ -375,7 +431,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-12-01",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "ab-vetcove-2ac236aa-3ffa-4dee-b795-c20225e718ef",
@@ -389,7 +445,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-12-01",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "gh-consensys-8397772",
@@ -403,7 +459,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-30",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "gh-figure-8841922002",
@@ -417,7 +473,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-30",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "gh-mindgrub-8219792003",
@@ -431,7 +487,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-30",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "ab-bjakcareer-3dfde650-4e74-4668-b190-6c832dd10797",
@@ -445,7 +501,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-11-30",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "ab-geniusai-a0732d0d-73e0-4cfc-9593-41b8865b6324",
@@ -459,7 +515,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-11-30",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "ab-handshake-cfce596f-d7be-4703-bcbe-6d8c94643dc3",
@@ -473,7 +529,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-11-30",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "ab-canals-176dbba0-6a6e-423f-a5f8-2e3fca5be916",
@@ -487,7 +543,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-11-27",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "gh-twinhealth-6020240004",
@@ -501,7 +557,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-25",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "ab-assured-edec46b0-ebcd-471a-a44a-bb2721041bb6",
@@ -515,7 +571,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-11-25",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "ab-assured-2d41f005-2af4-438b-ab6d-9156c8f31367",
@@ -529,7 +585,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-11-25",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "ab-assured-7be0651f-9f3e-4194-82d4-bcc00e2b48d0",
@@ -543,7 +599,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-11-25",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "ab-cambio-8253f3fb-9be1-4d1f-9c76-4b7513748e74",
@@ -557,7 +613,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-11-25",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "gh-fashionnova-7291424",
@@ -571,7 +627,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-24",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "gh-flodesk-5494075008",
@@ -585,7 +641,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-24",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "gh-ondofinance-4520498009",
@@ -599,7 +655,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-24",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "gh-upstart-8415529",
@@ -613,7 +669,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-24",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "gh-databento-8407374",
@@ -627,7 +683,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-23",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "gh-reddit-8201913",
@@ -641,7 +697,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-23",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "gh-reddit-7701558",
@@ -655,7 +711,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-23",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "gh-themotleyfool-5295962007",
@@ -669,7 +725,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-23",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "lv-teamsnap-0c158d3c-a42e-4cea-88dc-cac74457918c",
@@ -683,7 +739,7 @@
     "platform": "lever",
     "roleType": "product_design",
     "posted": "2026-11-23",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "ab-rula-63921243-2642-4417-b9bf-9c8671cb038f",
@@ -697,7 +753,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-11-23",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   },
   {
     "id": "ab-tilthq-df39a058-5fbd-4aab-b17a-2f4d814e38ae",
@@ -711,20 +767,6 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-11-21",
-    "scraped": "2026-12-04"
-  },
-  {
-    "id": "gh-tailscale-4757463005",
-    "title": "Product Designer, Docs & Learning",
-    "company": "tailscale",
-    "companyUrl": "https://boards.greenhouse.io/tailscale",
-    "location": "Remote (United States)",
-    "city": "",
-    "remote": true,
-    "url": "https://job-boards.greenhouse.io/tailscale/jobs/4757463005",
-    "platform": "greenhouse",
-    "roleType": "product_design",
-    "posted": "2026-11-20",
-    "scraped": "2026-12-04"
+    "scraped": "2026-12-05"
   }
 ]
