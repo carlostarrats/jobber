@@ -10,8 +10,78 @@
     "url": "https://job-boards.greenhouse.io/engine/jobs/8201746003",
     "platform": "greenhouse",
     "roleType": "product_design",
+    "posted": "2026-12-08",
+    "scraped": "2026-12-08"
+  },
+  {
+    "id": "gh-twilio-8433710",
+    "title": "Senior Web UX Designer",
+    "company": "twilio",
+    "companyUrl": "https://boards.greenhouse.io/twilio",
+    "location": "Remote - US",
+    "city": "US",
+    "remote": true,
+    "url": "https://job-boards.greenhouse.io/twilio/jobs/8433710",
+    "platform": "greenhouse",
+    "roleType": "ux_design",
+    "posted": "2026-12-08",
+    "scraped": "2026-12-08"
+  },
+  {
+    "id": "gh-affirm-8215882003",
+    "title": "Staff Product Designer, Loyalty Buyer Protection",
+    "company": "affirm",
+    "companyUrl": "https://boards.greenhouse.io/affirm",
+    "location": "Remote US",
+    "city": "Remote US",
+    "remote": true,
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8215882003",
+    "platform": "greenhouse",
+    "roleType": "product_design",
     "posted": "2026-12-07",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
+  },
+  {
+    "id": "gh-dropbox-8417417",
+    "title": "Staff Product Designer",
+    "company": "dropbox",
+    "companyUrl": "https://boards.greenhouse.io/dropbox",
+    "location": "Remote - US: Select locations",
+    "city": "US: Select locations",
+    "remote": true,
+    "url": "https://jobs.dropbox.com/listing/8417417?gh_jid=8417417",
+    "platform": "greenhouse",
+    "roleType": "product_design",
+    "posted": "2026-12-07",
+    "scraped": "2026-12-08"
+  },
+  {
+    "id": "gh-ethoslife-8631379002",
+    "title": "Principal Product Designer",
+    "company": "ethoslife",
+    "companyUrl": "https://boards.greenhouse.io/ethoslife",
+    "location": "Remote US",
+    "city": "Remote US",
+    "remote": true,
+    "url": "https://job-boards.greenhouse.io/ethoslife/jobs/8631379002",
+    "platform": "greenhouse",
+    "roleType": "product_design",
+    "posted": "2026-12-07",
+    "scraped": "2026-12-08"
+  },
+  {
+    "id": "gh-twilio-8310632",
+    "title": "Staff Product Designer",
+    "company": "twilio",
+    "companyUrl": "https://boards.greenhouse.io/twilio",
+    "location": "Remote - US",
+    "city": "US",
+    "remote": true,
+    "url": "https://job-boards.greenhouse.io/twilio/jobs/8310632",
+    "platform": "greenhouse",
+    "roleType": "product_design",
+    "posted": "2026-12-07",
+    "scraped": "2026-12-08"
   },
   {
     "id": "ab-actcareers-5c1813c0-6ea1-4b0a-b0f5-1616dfa66f67",
@@ -25,7 +95,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-12-07",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "ab-actcareers-74f7575f-9515-4b5c-a75f-39f08050a40c",
@@ -39,7 +109,7 @@
     "platform": "ashby",
     "roleType": "ux_design",
     "posted": "2026-12-07",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "ab-actcareers-fb92928d-a488-4073-a340-b7cf3b85f4aa",
@@ -53,7 +123,7 @@
     "platform": "ashby",
     "roleType": "ux_design",
     "posted": "2026-12-07",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "ab-actcareers-5135ab14-2876-4015-8bb1-5eed6e102b45",
@@ -67,7 +137,7 @@
     "platform": "ashby",
     "roleType": "ux_design",
     "posted": "2026-12-07",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "ab-actcareers-4cada5a2-dd75-46ae-b596-241183b9267b",
@@ -81,7 +151,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-12-07",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "ab-bjakcareer-3dfde650-4e74-4668-b190-6c832dd10797",
@@ -95,7 +165,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-12-07",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "gh-coinbase-8114474",
@@ -109,21 +179,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-04",
-    "scraped": "2026-12-07"
-  },
-  {
-    "id": "gh-twilio-8433710",
-    "title": "Senior Web UX Designer",
-    "company": "twilio",
-    "companyUrl": "https://boards.greenhouse.io/twilio",
-    "location": "Remote - US",
-    "city": "US",
-    "remote": true,
-    "url": "https://job-boards.greenhouse.io/twilio/jobs/8433710",
-    "platform": "greenhouse",
-    "roleType": "ux_design",
-    "posted": "2026-12-04",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "gh-wing-8882257002",
@@ -137,7 +193,7 @@
     "platform": "greenhouse",
     "roleType": "ux_design",
     "posted": "2026-12-04",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "gh-air-4472587009",
@@ -151,7 +207,7 @@
     "platform": "greenhouse",
     "roleType": "ux_design",
     "posted": "2026-12-03",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "gh-coinbase-8439583",
@@ -165,7 +221,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-03",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "gh-dropbox-8404838",
@@ -179,7 +235,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-03",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "gh-kettle-8961259002",
@@ -193,7 +249,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-03",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "gh-nex-5166369008",
@@ -207,21 +263,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-03",
-    "scraped": "2026-12-07"
-  },
-  {
-    "id": "gh-twilio-8310632",
-    "title": "Staff Product Designer",
-    "company": "twilio",
-    "companyUrl": "https://boards.greenhouse.io/twilio",
-    "location": "Remote - US",
-    "city": "US",
-    "remote": true,
-    "url": "https://job-boards.greenhouse.io/twilio/jobs/8310632",
-    "platform": "greenhouse",
-    "roleType": "product_design",
-    "posted": "2026-12-03",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "ab-middesk-c7f766eb-2824-4096-ba8f-67feeb9c0d90",
@@ -235,7 +277,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-12-03",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "ab-reacher-79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
@@ -249,7 +291,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-12-03",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "gh-coinbase-8301285",
@@ -263,7 +305,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-02",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "gh-coinbase-8280149",
@@ -277,7 +319,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-02",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "gh-life360-8790900002",
@@ -291,7 +333,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-02",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "gh-otter-8783008002",
@@ -305,7 +347,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-02",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "gh-samsara-8358687",
@@ -319,7 +361,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-02",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "gh-samsara-8358690",
@@ -333,7 +375,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-02",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "gh-teamlfg-6265859004",
@@ -347,7 +389,7 @@
     "platform": "greenhouse",
     "roleType": "ux_design",
     "posted": "2026-12-02",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "gh-calm-8966813002",
@@ -361,7 +403,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-01",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "gh-clearstreet-8241344",
@@ -375,7 +417,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-01",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "gh-coinbase-8407169",
@@ -389,7 +431,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-01",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "gh-evolvevacationrental-8035010003",
@@ -403,7 +445,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-01",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "gh-oscar-7681404",
@@ -417,7 +459,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-01",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "gh-oscar-8429954",
@@ -431,7 +473,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-12-01",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "ab-hims-and-hers-0e7f0c30-be49-485c-8fd2-6cbb115c5e98",
@@ -445,7 +487,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-12-01",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "ab-vetcove-2ac236aa-3ffa-4dee-b795-c20225e718ef",
@@ -459,7 +501,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-12-01",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "gh-consensys-8397772",
@@ -473,7 +515,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-30",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "gh-figure-8841922002",
@@ -487,7 +529,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-30",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "gh-mindgrub-8219792003",
@@ -501,7 +543,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-30",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "ab-geniusai-a0732d0d-73e0-4cfc-9593-41b8865b6324",
@@ -515,7 +557,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-11-30",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "ab-handshake-cfce596f-d7be-4703-bcbe-6d8c94643dc3",
@@ -529,7 +571,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-11-30",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "ab-canals-176dbba0-6a6e-423f-a5f8-2e3fca5be916",
@@ -543,7 +585,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-11-27",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "gh-twinhealth-6020240004",
@@ -557,7 +599,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-25",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "ab-assured-edec46b0-ebcd-471a-a44a-bb2721041bb6",
@@ -571,7 +613,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-11-25",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "ab-assured-2d41f005-2af4-438b-ab6d-9156c8f31367",
@@ -585,7 +627,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-11-25",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "ab-assured-7be0651f-9f3e-4194-82d4-bcc00e2b48d0",
@@ -599,7 +641,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-11-25",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "ab-cambio-8253f3fb-9be1-4d1f-9c76-4b7513748e74",
@@ -613,7 +655,7 @@
     "platform": "ashby",
     "roleType": "product_design",
     "posted": "2026-11-25",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "gh-fashionnova-7291424",
@@ -627,7 +669,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-24",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "gh-flodesk-5494075008",
@@ -641,7 +683,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-24",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "gh-ondofinance-4520498009",
@@ -655,7 +697,7 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-24",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   },
   {
     "id": "gh-upstart-8415529",
@@ -669,90 +711,6 @@
     "platform": "greenhouse",
     "roleType": "product_design",
     "posted": "2026-11-24",
-    "scraped": "2026-12-07"
-  },
-  {
-    "id": "gh-databento-8407374",
-    "title": "Senior Product Designer ",
-    "company": "databento",
-    "companyUrl": "https://boards.greenhouse.io/databento",
-    "location": "Remote / San Francisco / New York / Salt Lake City",
-    "city": "San Francisco / New York / Salt Lake City",
-    "remote": true,
-    "url": "https://job-boards.greenhouse.io/databento/jobs/8407374",
-    "platform": "greenhouse",
-    "roleType": "product_design",
-    "posted": "2026-11-23",
-    "scraped": "2026-12-07"
-  },
-  {
-    "id": "gh-reddit-8201913",
-    "title": "Senior Product Designer, Ads",
-    "company": "reddit",
-    "companyUrl": "https://boards.greenhouse.io/reddit",
-    "location": "Remote - United States",
-    "city": "United States",
-    "remote": true,
-    "url": "https://job-boards.greenhouse.io/reddit/jobs/8201913",
-    "platform": "greenhouse",
-    "roleType": "product_design",
-    "posted": "2026-11-23",
-    "scraped": "2026-12-07"
-  },
-  {
-    "id": "gh-reddit-7701558",
-    "title": "Staff Product Designer, Growth",
-    "company": "reddit",
-    "companyUrl": "https://boards.greenhouse.io/reddit",
-    "location": "Remote - United States",
-    "city": "United States",
-    "remote": true,
-    "url": "https://job-boards.greenhouse.io/reddit/jobs/7701558",
-    "platform": "greenhouse",
-    "roleType": "product_design",
-    "posted": "2026-11-23",
-    "scraped": "2026-12-07"
-  },
-  {
-    "id": "gh-themotleyfool-5295962007",
-    "title": "Senior Product Designer (Contract) ",
-    "company": "themotleyfool",
-    "companyUrl": "https://boards.greenhouse.io/themotleyfool",
-    "location": "United States - Remote",
-    "city": "United States - Remote",
-    "remote": true,
-    "url": "https://job-boards.greenhouse.io/themotleyfool/jobs/5295962007",
-    "platform": "greenhouse",
-    "roleType": "product_design",
-    "posted": "2026-11-23",
-    "scraped": "2026-12-07"
-  },
-  {
-    "id": "lv-teamsnap-0c158d3c-a42e-4cea-88dc-cac74457918c",
-    "title": "Product Designer, Scheduling",
-    "company": "teamsnap",
-    "companyUrl": "https://jobs.lever.co/teamsnap",
-    "location": "Remote",
-    "city": "",
-    "remote": true,
-    "url": "https://jobs.lever.co/teamsnap/0c158d3c-a42e-4cea-88dc-cac74457918c",
-    "platform": "lever",
-    "roleType": "product_design",
-    "posted": "2026-11-23",
-    "scraped": "2026-12-07"
-  },
-  {
-    "id": "ab-rula-63921243-2642-4417-b9bf-9c8671cb038f",
-    "title": "Senior Product Designer - Patient Matching",
-    "company": "rula",
-    "companyUrl": "https://jobs.ashbyhq.com/rula",
-    "location": "Remote - United States",
-    "city": "United States",
-    "remote": true,
-    "url": "https://jobs.ashbyhq.com/rula/63921243-2642-4417-b9bf-9c8671cb038f",
-    "platform": "ashby",
-    "roleType": "product_design",
-    "posted": "2026-11-23",
-    "scraped": "2026-12-07"
+    "scraped": "2026-12-08"
   }
 ]
