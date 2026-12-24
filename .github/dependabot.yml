@@ -6,34 +6,28 @@ updates:
     directory: "/web"
     schedule:
       interval: "weekly"
+    open-pull-requests-limit: 0  # no regular updates; security fixes still come, bundled
     groups:
       web-security:
         applies-to: security-updates
-        patterns: ["*"]
-      web-updates:
-        applies-to: version-updates
         patterns: ["*"]
 
   - package-ecosystem: "pip"
     directory: "/scraper"
     schedule:
       interval: "weekly"
+    open-pull-requests-limit: 0  # no regular updates; security fixes still come, bundled
     groups:
       scraper-security:
         applies-to: security-updates
-        patterns: ["*"]
-      scraper-updates:
-        applies-to: version-updates
         patterns: ["*"]
 
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
       interval: "weekly"
+    open-pull-requests-limit: 0  # no regular updates; security fixes still come, bundled
     groups:
       actions-security:
         applies-to: security-updates
-        patterns: ["*"]
-      actions-updates:
-        applies-to: version-updates
         patterns: ["*"]
