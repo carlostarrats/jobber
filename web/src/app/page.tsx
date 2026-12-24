@@ -380,8 +380,11 @@ export default function Home() {
   const [archived, setArchived] = useState<Set<string>>(new Set());
   const [expandedCompanies, setExpandedCompanies] = useState<Set<string>>(new Set());
 
-  // Load archived from localStorage on mount
+  // Load archived from localStorage on mount. This must run after hydration
+  // (the page is prerendered, where localStorage doesn't exist), so a lazy
+  // useState initializer would cause a hydration mismatch.
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setArchived(getArchived());
   }, []);
 

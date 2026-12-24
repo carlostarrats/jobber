@@ -1,0 +1,39 @@
+# Group Dependabot updates into one PR per folder per week instead of one PR
+# per library, so there is a single PR (and a single email) to review.
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/web"
+    schedule:
+      interval: "weekly"
+    groups:
+      web-security:
+        applies-to: security-updates
+        patterns: ["*"]
+      web-updates:
+        applies-to: version-updates
+        patterns: ["*"]
+
+  - package-ecosystem: "pip"
+    directory: "/scraper"
+    schedule:
+      interval: "weekly"
+    groups:
+      scraper-security:
+        applies-to: security-updates
+        patterns: ["*"]
+      scraper-updates:
+        applies-to: version-updates
+        patterns: ["*"]
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      actions-security:
+        applies-to: security-updates
+        patterns: ["*"]
+      actions-updates:
+        applies-to: version-updates
+        patterns: ["*"]
